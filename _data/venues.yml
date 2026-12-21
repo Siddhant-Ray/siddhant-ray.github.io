@@ -2,7 +2,7 @@
   url: https://www.usenix.org/conference/nsdi24/poster-session
   color: "#d87c5a"
 
-"HOTNETS":
+"HotNets":
   url: https://conferences.sigcomm.org/hotnets/2022/index.html
   color: "#d87c5a"
 
@@ -40,4 +40,8 @@
 
 "PACMI":
   url: https://sites.google.com/view/pacmi/home?authuser=0
+  color: "#d87c5a"
+
+"HotMobile":
+  url: https://hotmobile.org/2027/
   color: "#d87c5a"
